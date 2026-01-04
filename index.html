@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ultimate Quiz Experience</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="glass-bg"></div>
+    <div class="container">
+        <div id="quiz-header">
+            <h1>Quiz Master</h1>
+            <div class="progress-container">
+                <div id="progress-bar"></div>
+            </div>
+        </div>
+
+        <div id="quiz-body">
+            <div id="question-container">
+                <h2 id="question">Loading question...</h2>
+                <div id="answer-buttons" class="answer-grid"></div>
+            </div>
+            <div class="controls">
+                <button id="next-btn" class="btn primary-btn hide">Next Question</button>
+            </div>
+        </div>
+
+        <div id="result-container" class="hide">
+            <div class="result-card">
+                <h2>Quiz Complete!</h2>
+                <div class="score-circle">
+                    <span id="score-val">0</span>
+                    <small id="total-val">/0</small>
+                </div>
+                <p id="feedback-text">Great effort!</p>
+                <button id="restart-btn" class="btn secondary-btn">Try Again</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
